@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website - Radhika Shrivastava</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+
+<body>
+    <div id="wrapper">
+        <div id="container">
+            <nav>
+                <div class="logo">Portfolio</div>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#resume">Resume</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="burger">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </nav>
+            <div class="hero-section">
+                <div class="faded-text">Radhika</div>
+
+                <div class="hero-section-left">
+                    <div class="hero-section-heading">Hi! Radhika Shrivastava</div>
+
+                    <div class="hero-section-heading hero-section-sub-heading">
+                        I am a <span class="role">Backend Developer</span>
+                    </div>
+
+                    <div class="hero-section-description">
+                        I'm a software developer and here is my portfolio website. Here you'll
+                        learn about my journey as a software developer.
+                    </div>
+
+                    <div class="btn-pink" id="btn">Hire me</div>
+                </div>
+
+                <div class="hero-section-right">
+                    <div id="hero-canvas"></div>
+                    <div class="profile-image-container">
+                        <img src="./WhatsApp Image 2022-12-19 at 23.23.20 (1).jpeg" alt="" class="profile-image">
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills-container" id="skills">
+                <div class="skill-container-left">
+                    <div class="skill-heading">
+                        <span class="caps">M</span>e and
+                        <br />
+                        MyTech Stack
+                    </div>
+                    <div class="skill-subHeading">
+                        <p>
+                            Hi Everyone My name is Radhika Shrivastava I am a Full Stack Web Developer ,I possess a
+                            strong foundation in full-stack web development, with hands-on experience in HTML, CSS,
+                            JavaScript, and modern frameworks like React.js. My knowledge of the JavaScript DOM and
+                            Node.js has enabled me to build dynamic, responsive, and user-friendly web applications.
+                            I've developed multiple projects that showcase my ability to create both the front-end and
+                            back-end of applications effectively. In addition to web development, I am proficient in
+                            programming languages such as Java, C++, and C, which have sharpened my problem-solving and
+                            logical thinking abilities. I also have experience working with relational databases like
+                            Oracle and MySQL, giving me a solid grasp of database design and SQL queries. I actively use
+                            GitHub to manage my projects, collaborate with others, and demonstrate my work—reflecting my
+                            commitment to writing clean, maintainable, and version-controlled code. I'm continuously
+                            working on enhancing my skill set and staying updated with the latest industry trends.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="skill-container-right">
+                    <img src="./images/userAsset/blob vector.png" class="blob-style" alt="" />
+
+                    <img src="./images/stack/HTML.png" alt="" class="skills-logo" />
+                    <img src="./images/stack/CSS.png" alt="" class="skills-logo" />
+                    <img src="./images/stack/Javascript.svg" alt="" class="skills-logo" />
+                    <img src="./images/stack/React.png" alt="" class="skills-logo" />
+                    <img src="./images/stack/NodeJs.svg" alt="" class="skills-logo" />
+                    <img src="./images/stack/Next.svg" alt="" class="skills-logo" />
+                    <img src="./images/stack/Redux.svg" alt="" class="skills-logo" />
+                    <img src="./images/stack/Bootstrap.svg" alt="" class="skills-logo" />
+                    <img src="./images/stack/MaterialUI.svg" alt="" class="skills-logo" />
+                    <img src="./images/stack/Express.png" alt="" class="skills-logo" />
+                    <img src="./images/stack/Git.svg" alt="" class="skills-logo" />
+                    <img src="./images/stack/Github.svg" alt="" class="skills-logo" />
+                    <img src="./images/stack/Graphql.svg" alt="" class="skills-logo" />
+                    <img src="./images/stack/MongoDB.svg" alt="" class="skills-logo" />
+                    <img src="./images/stack/Vercel.svg" alt="" class="skills-logo" />
+                    <img src="./images/stack/ChartJs.svg" alt="" class="skills-logo" />
+                    <img src="./images/stack/Bash.svg" alt="" class="skills-logo" />
+                    <img src="./images/stack/Docker.svg" alt="" class="skills-logo" />
+                    <img src="./images/stack/K8s.svg" alt="" class="skills-logo" />
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg" alt="C++"
+                        class="skills-logo" />
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png" alt="C"
+                        class="skills-logo" />
+                    <img src="https://www.mysql.com/common/logos/logo-mysql-170x115.png" alt="MySQL"
+                        class="skills-logo" />
+                </div>
+            </div>
+
+            <section class="projects" id="projects">
+                <h2 class="section-title">My Projects</h2>
+                <div class="project-container">
+                    <!-- Project 1 -->
+                    <div class="project-card" id="project1">
+                        <div class="project-content">
+                            <div class="project-skills-container">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png"
+                                    alt="JavaScript" class="project-skill" />
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/IMG_logo_%282017%29.svg"
+                                    alt="HTML" class="project-skill" />
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg" alt="CSS"
+                                    class="project-skill" />
+
+                                <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png"
+                                    alt="GitHub API" class="project-skill" />
+                            </div>
+                            <h2 class="project-heading">Ecommerce Site</h2>
+                            <p class="project-subHeading">
+                                A Node.js-based eCommerce web application that allows users to browse, search, and
+                                purchase products online.
+                                The app includes features such as product listings, category filtering, shopping cart
+                                management, secure user authentication, and order processing.
+                                Built with Node.js, MongoDB, and modern JavaScript, featuring RESTful APIs,
+                                real-time data handling, payment gateway integration, error handling, and a fully
+                                responsive UI design.
+                            </p>
+                            <!-- link for project - -->
+                            <a href="../animation/ani.html" class="project-link">View Project</a>
+
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card" id="project2">
+                        <div class="project-number project-number-left">02</div>
+                        <div class="project-content project-content-left">
+                            <div class="project-skills-container">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/IMG_logo_%282017%29.svg"
+                                    alt="HTML" class="project-skill" />
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg" alt="CSS"
+                                    class="project-skill" />
+                               
+                                <img src="https://cdn-icons-png.flaticon.com/128/1126/1126012.png" alt="React" class="project-skill" />
+                            </div>
+                            <h2 class="project-heading">Hospital Management System</h2>
+                            <p class="project-subHeading">
+                                Hospital Management System is a React.js-based web application designed to simplify
+                                hospital management processes through a clean and interactive user interface. The
+                                project includes features such as patient registration, doctor listings, appointment
+                                scheduling, dashboard management, and medical information display. Built using modern
+                                React concepts and responsive design techniques, the application provides a smooth user
+                                experience and demonstrates effective frontend development skills with reusable
+                                components and dynamic data handling.
+
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card" id="project3">
+                        <div class="project-number project-number-right">03</div>
+                        <div class="project-content project-content-right">
+                            <div class="project-skills-container">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/IMG_logo_%282017%29.svg"
+                                    alt="HTML" class="project-skill" />
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg" alt="CSS"
+                                    class="project-skill" />
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png"
+                                    alt="JavaScript" class="project-skill" />
+                              
+                            </div>
+                            <h2 class="project-heading">Razorpay Clone</h2>
+                            <p class="project-subHeading">
+                                A responsive clone of Razorpay's payment gateway interface. Features include a modern UI
+                                design,
+                                payment form integration, and interactive elements. Built with HTML, CSS, Tailwind CSS,
+                                and
+                                JavaScript, showcasing advanced frontend development skills and attention to detail in
+                                UI/UX design.
+                            </p>
+
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <!-- <div class="project-card" id="project4">
+                        <div class="project-number project-number-right">04</div>
+                        <div class="project-content project-content-right">
+                            <div class="project-skills-container">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/IMG_logo_%282017%29.svg"
+                                    alt="HTML" class="project-skill" />
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg" alt="CSS"
+                                    class="project-skill" />
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png"
+                                    alt="JavaScript" class="project-skill" />
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Unofficial_JavaScript_logo_2.svg"
+                                    alt="DOM" class="project-skill" />
+                                <img src="data:image/png;base64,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"
+                                    alt="Discord" class="project-skill" />
+                            </div>
+                            <h2 class="project-heading">Discord Clone</h2>
+                            <p class="project-subHeading">
+                                A responsive Discord clone with real-time chat functionality. Features include user
+                                authentication,
+                                channel management, direct messaging, and real-time updates. Built with HTML, CSS,
+                                JavaScript,
+                                and integrated with Discord's API for authentic chat experience.
+                            </p>
+
+                        </div>
+                    </div> -->
+
+                    <!-- Project 5 -->
+                    <!-- <div class="project-card" id="project5">
+                        <div class="project-number project-number-left">05</div>
+                        <div class="project-content project-content-left">
+                            <div class="project-skills-container">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/IMG_logo_%282017%29.svg"
+                                    alt="HTML" class="project-skill" />
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg" alt="CSS"
+                                    class="project-skill" />
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png"
+                                    alt="JavaScript" class="project-skill" />
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Unofficial_JavaScript_logo_2.svg"
+                                    alt="DOM" class="project-skill" />
+                                <img src="https://cdn-icons-png.flaticon.com/512/159/159469.png" alt="Security"
+                                    class="project-skill" />
+                            </div> -->
+                            <!-- <h2 class="project-heading">Password Generator</h2>
+                            <p class="project-subHeading">
+                                A secure password generator that allows users to create strong passwords with
+                                customizable options.
+                                Features include length control, uppercase/lowercase letters, numbers, and special
+                                characters selection.
+                                Built with HTML, CSS, and JavaScript, providing a user-friendly interface for generating
+                                secure passwords.
+                            </p>
+
+                        </div>
+                    </div> -->
+
+                    <!-- Project 6 -->
+                    <div class="project-card" id="project6">
+                        <div class="project-number project-number-right">04</div>
+                        <div class="project-content project-content-right">
+                            <div class="project-skills-container">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/IMG_logo_%282017%29.svg"
+                                    alt="HTML" class="project-skill" />
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg" alt="CSS"
+                                    class="project-skill" />
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png"
+                                    alt="JavaScript" class="project-skill" />
+                                <img src="https://cdn-icons-png.flaticon.com/512/2091/2091947.png" alt="Game"
+                                    class="project-skill" />
+                            </div>
+                            <h2 class="project-heading">Tic Tac Toe</h2>
+                            <p class="project-subHeading">
+                                A classic Tic Tac Toe game with a modern interface. Features include player turn
+                                tracking,
+                                win detection, and a clean game board design. Built with HTML, CSS, and JavaScript,
+                                showcasing interactive game development and DOM manipulation skills.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about" id="about">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-container">
+                    <div class="about-content">
+                        <div class="about-text">
+                            <p>
+                                I am a passionate Full Stack Web Developer with a completed MCA degree and a strong
+                                interest in building modern and scalable web applications. I specialize in developing
+                                responsive and user-friendly web solutions using modern technologies and frameworks.
+                                With hands-on experience in both frontend and backend development, I enjoy turning ideas
+                                into real-world digital products while continuously enhancing my technical skills and
+                                exploring new technologies.
+                            </p>
+                            <p>
+                                My journey in web development has equipped me with expertise in HTML, CSS, JavaScript,
+                                and modern frameworks like React.js. I take pride in creating responsive, user-friendly
+                                applications that solve real-world problems.
+                            </p>
+                            <p>
+                                My technical skills extend to:
+                            </p>
+                            <ul class="skills-list">
+                                <li>Frontend Development: HTML5, CSS3, JavaScript, React.js, Tailwind CSS</li>
+                                <li>Backend Development: Node.js, RESTful APIs</li>
+                                <li>Database Management: MongoDB, MySQL</li>
+                                <li>Version Control: Git, GitHub</li>
+                                <li>Programming Languages: C, C++</li>
+                            </ul>
+                            <p>
+                                I am constantly learning and exploring new technologies to enhance my development
+                                skills. My goal is to create efficient, scalable, and maintainable applications that
+                                provide excellent user experiences.
+                            </p>
+                        </div>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">2+</span>
+                                <span class="stat-label">Years Experience</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">10+</span>
+                                <span class="stat-label">Projects Completed</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">5+</span>
+                                <span class="stat-label">Technologies Mastered</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="resume" id="resume">
+                <h2 class="section-title">Resume</h2>
+                <div class="resume-container">
+                    <div class="resume-content">
+                        <div class="resume-text">
+                            <p>
+                                Feel free to download my resume to learn more about my experience and skills.
+                            </p>
+                        </div>
+                        <div class="resume-download">
+                            <a href="./Radhika_CV.pdf" download="" class="btn-pink btn-resume">
+                                <i class="fas fa-download"></i>
+                                <span>Download Resume</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contact" id="contact">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-container">
+                    <div class="contact-content">
+                        <div class="contact-text">
+                            <p>
+                                I'm currently looking for new opportunities. Whether you have a question or just want to
+                                say hi, I'll try my best to get back to you!
+                            </p>
+                        </div>
+                        <div class="contact-links">
+                            <a href="mailto:radhika@gmail.com" class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>radhikashrivastava2904@gmail.com</span>
+                            </a>
+                            <a href="https://www.linkedin.com/feed/" target="_blank" class="contact-item">
+                                <i class="fab fa-linkedin"></i>
+                                <span>https://www.linkedin.com/in/radhika-shrivastava-24a329204/</span>
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+    </div>
+
+</body>
+
+
+</html>
